@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 174" width="760" height="174" role="img" aria-labelledby="title">
+  <title id="title">Adam Jaamour — AI engineer, founder and guest lecturer</title>
+  <style>
+    text { font-family: 'SFMono-Regular', Consolas, 'Liberation Mono', monospace }
+    .role { clip-path: inset(0 100% 0 0) fill-box; animation: type 15s steps(46) infinite }
+    .second { animation-delay: 5s }
+    .third { animation-delay: 10s }
+    @keyframes type {
+      0%, 33%, 100% { clip-path: inset(0 100% 0 0) fill-box }
+      10%, 30% { clip-path: inset(0 0 0 0) fill-box }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .role { animation: none }
+      .first { clip-path: none }
+    }
+  </style>
+  <rect x="1" y="1" width="758" height="172" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <g fill="#43e399">
+    <circle cx="26" cy="22" r="5" opacity=".35"/>
+    <circle cx="44" cy="22" r="5" opacity=".65"/>
+    <circle cx="62" cy="22" r="5"/>
+  </g>
+  <text x="380" y="28" text-anchor="middle" font-size="17" fill="#a3b6be">adam@adamouization:~</text>
+  <path d="M1 43H759" stroke="#30363d"/>
+  <text x="26" y="101" font-size="46" font-weight="bold" fill="#f0f6fc"><tspan fill="#43e399">$</tspan> Adam Jaamour</text>
+  <g fill="#43e399" font-size="24">
+    <text x="26" y="145">›</text>
+    <text x="55" y="145" class="role first">Lead Forward-Deployed AI Engineer @ causaLens</text>
+    <text x="55" y="145" class="role second">Founder @ Second Order Software</text>
+    <text x="55" y="145" class="role third">Guest Lecturer @ University of Cambridge</text>
+  </g>
+</svg>

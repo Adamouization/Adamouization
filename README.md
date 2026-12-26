@@ -1,37 +1,73 @@
-# Adam Jaamour [![Profile Views badge](https://hits.sh/github.com/Adamouization.svg?label=profile%20views&extraCount=2849&color=007ec6)](https://hits.sh/github.com/Adamouization/) [![Hits](https://hits.sh/github.com/Adamouization.svg?view=today-total&label=views%20today&extraCount=2848&color=007ec6)](https://hits.sh/github.com/Adamouization/) ![GitHub Followers](https://img.shields.io/github/followers/Adamouization) ![GitHub Stars Earned](https://img.shields.io/github/stars/Adamouization)
+<h1 align="center"><a href="https://adam.jaamour.com/"><img src="assets/terminal.svg" width="100%" alt="Adam Jaamour — AI engineer, founder and guest lecturer"></a></h1>
 
-<!-- From HITS: 1049 views  -->
-<!-- From visitor-badge: 1800 views -->
-<!-- ![](https://visitor-badge.glitch.me/badge?page_id=Adamouization) -->
+<p align="center">
+  <a href="https://adam.jaamour.com/">Portfolio</a> ·
+  <a href="https://secondorder.software/">∂² Second Order Software</a> ·
+  <a href="https://www.linkedin.com/in/adamjaamour/">LinkedIn</a> ·
+  <a href="https://x.com/Adamouization">X</a> ·
+  <a href="mailto:hello@jaamour.com">Email</a>
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=30&duration=4000&pause=1000&color=03C812&vCenter=true&width=500&lines=Data+Scientist.;Software+Engineer.;Computer+Scientist.;Machine+Learning+Engineer.;Artificial+Intelligence.)](https://git.io/typing-svg)
+<!-- Historical views: 1,049 from HITS and 1,800 from visitor-badge. -->
+<p align="center">
+  <a href="https://hits.sh/github.com/Adamouization/"><img alt="Profile views" src="https://hits.sh/github.com/Adamouization.svg?label=profile%20views&extraCount=2849&color=08784e"></a>
+  <a href="https://hits.sh/github.com/Adamouization/"><img alt="Views today" src="https://hits.sh/github.com/Adamouization.svg?view=today-total&label=views%20today&extraCount=2848&color=08784e"></a>
+  <a href="https://github.com/Adamouization?tab=followers"><img alt="Followers" src="https://img.shields.io/github/followers/Adamouization?color=08784e&logo=github"></a>
+  <a href="https://github.com/Adamouization?tab=repositories"><img alt="Stars earned" src="https://img.shields.io/github/stars/Adamouization?color=08784e&logo=github"></a>
+</p>
 
-[![trophy](https://github-profile-trophy.vercel.app/?username=Adamouization&column=8&margin-w=10&no-bg=true&theme=matrix&rank=-?)](https://github.com/ryo-ma/github-profile-trophy)
+I'm Adam. At [causaLens](https://causalens.com/), I lead a team of AI engineers. We work with clients to find tasks worth automating, then build and deploy the agents that do the work.
 
-<div>
-  <img height="170" align="left" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Adamouization&count_private=true&include_all_commits=true&show_icons=true&show_owner=false&theme=chartreuse-dark" />
-  <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Adamouization&layout=compact&&langs_count=8&theme=chartreuse-dark&hide=scss,less,perl" />
-</div>
+I also guest lecture on agentic AI at the [University of Cambridge](https://www.chia.cam.ac.uk/), where I teach students on the MPhil in Human-Inspired AI how to build their own agents.
 
-<!--[![Adam's Github Activity Graph](https://github-readme-activity-graph.cyclic.app/graph?username=Adamouization&theme=chartreuse-dark&hide_border=False&radius=1)](https://github.com/ashutosh00710/github-readme-activity-graph)-->
+## ∂² [Second Order Software](https://secondorder.software/)
 
-## About me
+I founded Second Order Software to build and run my own products. I also [work with clients](https://secondorder.software/consulting#contact) on software architecture, AI automation and machine learning.
 
-- 🔭 I am an *Senior Applied Data Scientist* at causaLens, on the path to revolutionise the world of AI by stepping away from traditional Correlation Machine Learning and focusing on causal AI. Previously, I worked as a Data Scientist at NewDay developing ML models for credit decisioning. I completed my Artificial Intelligence Master’s degree from the University of St Andrews, during which I earned the all-time top grade in the Machine Learning module with a 99% average and graduated with the Dean’s List Award. Before my Master’s, I graduated from the University of Bath with a First-Class Honours degree in Computer Science, which included a 13-month placement as a software engineer with the Formula 1 team Scuderia Toro Rosso (today known as Scuderia Alpha Tauri). I am also actively working on side projects, encompassing topics such as generative AI, video game development and web development.
+| What I've built | What you can do with it |
+| --- | --- |
+| [🌍 GlobeFlix](https://www.globeflix.app/) | Pick two countries and find films you can both stream on Netflix or Disney+. |
+| [🧾 The Daily Receipt](https://www.thedailyreceipt.com/) | Print your calendar, weather, inbox highlights and a puzzle on a single receipt. |
+| [🎨 ToonStyle](https://www.toonstyleai.app/) | Turn a selfie, family photo or pet portrait into a cartoon. |
+| [⚡ Pokédex Checklist](https://www.pokedexchecklist.com/) | Track Pokémon cards by species and spot gaps in your National Pokédex. |
 
-- 💬 Ask me about my background and experiences:
-  - Senior Applied Data Scientist at [causaLens](https://causalens.com/) _(2023-present)_
-  - Data Scientist at [NewDay](https://www.newday.co.uk/) _(2021-2023)_
-  - Master's in Artificial Intelligence (achieved Distinction Rating and awarded Dean's List Award) at the [University of St Andrews](https://www.st-andrews.ac.uk/) _(2019-2020)_
-  - Software Engineer Intern at [Scuderia Rosso Formula 1 Team](https://scuderia.alphatauri.com/en/) (nowadays known as [VCARB](https://www.visacashapprb.com/en/)) _(2017-2018)_
-  - Bachelor's in Computer Science (graduated with First-class Honours) from the [University of Bath](https://www.bath.ac.uk/) _(2015-2019)_
+## Experience
 
-## My Stack: Programming Languages, Frameworks & Tools I use
+| Where | Role | When |
+| --- | --- | --- |
+| Second Order Software | Founder & Software Engineer | Dec 2026 – present |
+| causaLens | Lead Forward-Deployed AI Engineer | Dec 2025 – present |
+| University of Cambridge | Guest Lecturer | Nov 2025 – present |
+| causaLens | Senior Forward-Deployed Data Scientist | Oct 2023 – Dec 2025 |
+| [NewDay](https://www.newday.co.uk/) | Data Scientist | Feb 2021 – Oct 2023 |
+| Scuderia Toro Rosso F1 | Software Engineer (placement) | Jul 2017 – Aug 2018 |
 
 <details>
-<summary>Programming Languages</summary>
+<summary>From Formula 1 to causal AI · education and research</summary>
+
+At Toro Rosso, I worked on a web app that delivered terabytes of aerodynamic simulation data every week. At NewDay, I built credit risk models and led development of our internal ML library. My first projects at causaLens used forecasting and causal models to explore how different decisions could affect business outcomes.
+
+- **University of St Andrews** · MSc Artificial Intelligence, 2019–2020. Distinction, Dean’s List Award and 99% in Machine Learning.
+- **University of Bath** · BSc Computer Science, 2015–2019. First-Class Honours.
+- **PLOS ONE** · [A divide and conquer approach to maximise deep learning mammography classification accuracies](https://doi.org/10.1371/journal.pone.0280841) (2023) · [Code](https://github.com/Adamouization/Breast-Cancer-Detection-Mammogram-Deep-Learning-Publication)
+
+</details>
+
+## Toolbox
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,java,react,nextjs,postgres,pytorch,git&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,ts,java,react,nextjs,postgres,pytorch,git&theme=light" alt="Python, TypeScript, Java, React, Next.js, PostgreSQL, PyTorch and Git">
+</picture>
+
+I use **OpenCode**, **Claude Code** and **Codex** to write software. I connect agents to tools through MCP and write reusable skills for recurring tasks.
+
+<details>
+<summary>Languages and version control</summary>
   
 #### Main
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
@@ -42,14 +78,18 @@
 ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white)
 ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 #### Past Experience
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
 ![Haskell](https://img.shields.io/badge/Haskell-5e5086?style=for-the-badge&logo=haskell&logoColor=white)
 </details>
 
 <details>
-<summary>Frameworks</summary>
+<summary>Data science and web frameworks</summary>
 
 #### Data Science
+![LightGBM](https://img.shields.io/badge/LightGBM-08784e?style=for-the-badge)
+![XGBoost](https://img.shields.io/badge/XGBoost-245771?style=for-the-badge)
+![Seaborn](https://img.shields.io/badge/Seaborn-485b89?style=for-the-badge)
 ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) 
 ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
@@ -58,9 +98,11 @@
 ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
 ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-4868e4?style=for-the-badge&logo=opencv&logoColor=white)
 
 #### Web Development
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs)
+![React](https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react)
 ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) 
 ![DjangoREST](https://img.shields.io/badge/DJANGO-REST-ff1709?style=for-the-badge&logo=django&logoColor=white&color=ff1709&labelColor=gray) 
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) 
@@ -95,13 +137,14 @@
 ![Fedora](https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white)
 
 #### Hosting/SaaS/Databases
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Github Pages](https://img.shields.io/badge/github%20pages-121013?style=for-the-badge&logo=github&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
 ![CircleCI](https://img.shields.io/badge/circle%20ci-%23161616.svg?style=for-the-badge&logo=circleci&logoColor=white) ![TravisCI](https://img.shields.io/badge/travis%20ci-%232B2F33.svg?style=for-the-badge&logo=travis&logoColor=white)
 
 #### Design
-![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=#7D929E)
+![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Aseprite](https://img.shields.io/badge/Aseprite-FFFFFF?style=for-the-badge&logo=Aseprite&logoColor=7D929E)
 
 #### Workflow
 ![Bitbucket](https://img.shields.io/badge/bitbucket-%230047B3.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
@@ -114,36 +157,23 @@
 
 </details>
 
-## StackOverflow
+## GitHub activity
 
-StackOverflow              |  StackExchange
-:-------------------------:|:-------------------------:
-[![Adam Jaamour's's SO profile](https://stackoverflow-readme-profile.johannchopin.fr/profile/5609328?theme=dark)](https://stackoverflow.com/users/5609328/adam-jaamour?tab=profile)  |  <a href="https://stackexchange.com/users/7368221"><img src="https://stackexchange.com/users/flair/7368221.png?theme=dark" width="300" height="86" alt="profile for Adam Jaamour on Stack Exchange, a network of free, community-driven Q&amp;A sites" title="profile for Adam Jaamour on Stack Exchange, a network of free, community-driven Q&amp;A sites"></a>
+<img src="assets/generated/activity.svg" width="100%" alt="Weekly contributions, current and best streaks over the last 52 weeks, and primary languages of public repositories">
 
-<a href="https://stackoverflow-readme-profile.vercel.app/tags-league/python/users/5609328">
-  <img
-       src="https://stackoverflow-readme-profile.johannchopin.fr/tags-league-ranking/python/5609328?theme=dark"
-       alt="user:5609328's SO ranking for python"
-       height="25px"
-   >
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/snake-dark.svg">
+  <img src="assets/generated/snake.svg" width="100%" alt="A snake eating the squares on my GitHub contribution calendar">
+</picture>
 
-<br>
+## Open source & community
 
-## Find & Contact me
+- [Formula 1 Crash Statistics](https://github.com/Adamouization/Formula1-Crash-Stats) · A Flask app that turns Wikipedia race data into charts and tables.
+- [Solar Irradiance Forecasting](https://github.com/Adamouization/Solar-Irradiance-Forecasting) · Comparing LSTMs with statistical models for short-term forecasts.
+- [Pixel Platformer](https://github.com/Adamouization/Godot-Pixel-Platformer) · The game I built to learn Godot and pixel art.
 
-<a href="https://adam.jaamour.com/">
-  <img src="https://img.shields.io/badge/Portfolio%20Website-blueviolet?style=for-the-badge&logo=PyG&logoColor=white" alt="Linktree">
-</a>
+On Stack Overflow, I've answered questions about [why XGBoost reports different AUC scores](https://stackoverflow.com/a/77522537) and [how to close one-pixel gaps with OpenCV](https://stackoverflow.com/a/73632973).
 
-<a href="https://linktr.ee/adamouization">
-  <img src="https://img.shields.io/badge/Linktree-%23green?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree">
-</a>
-
-<a href="https://www.linkedin.com/in/adamjaamour/">
-  <img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-</a>
-
-<a href="https://stackoverflow.com/users/5609328/adam-jaamour?tab=profile">
-  <img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" alt="stackoverflow">
-</a>
+[![Stack Overflow reputation](https://img.shields.io/stackexchange/stackoverflow/r/5609328?style=for-the-badge&logo=stackoverflow&color=08784e)](https://stackoverflow.com/users/5609328/adam-jaamour)
+[![Stack Exchange](https://img.shields.io/badge/Stack_Exchange-1e5397?style=for-the-badge&logo=stackexchange)](https://stackexchange.com/users/7368221)
+[![Linktree](https://img.shields.io/badge/Linktree-08784e?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/adamouization)
