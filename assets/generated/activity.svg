@@ -67,6 +67,6 @@
     <text x="24" y="190">52 weeks</text>
     <text x="696" y="190" text-anchor="end">through 2026-12-26</text>
     <path d="M24 207H696" stroke="#30363d"/>
-    <text x="24" y="240">Repos: <tspan fill="#43e399">Python 10  ·  Jupyter Notebook 6  ·  Java 5  ·  TeX 5</tspan></text>
+    <text x="24" y="240">Repos: <tspan fill="#43e399">Python 11  ·  Jupyter Notebook 6  ·  Java 5  ·  TeX 5</tspan></text>
   </g>
 </svg>
