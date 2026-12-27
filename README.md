@@ -39,8 +39,8 @@ I founded Second Order Software to build and run my own products. I also [work w
 | causaLens | Lead Forward-Deployed AI Engineer | Dec 2025 – present |
 | University of Cambridge | Guest Lecturer | Nov 2025 – present |
 | causaLens | Senior Forward-Deployed Data Scientist | Oct 2023 – Dec 2025 |
-| [NewDay](https://www.newday.co.uk/) | Data Scientist | Feb 2021 – Oct 2023 |
-| Scuderia Toro Rosso F1 | Software Engineer (placement) | Jul 2017 – Aug 2018 |
+| NewDay | Data Scientist | Feb 2021 – Oct 2023 |
+| Scuderia Toro Rosso F1 | Software Engineer | Jul 2017 – Aug 2018 |
 
 <details>
 <summary>From Formula 1 to causal AI · education and research</summary>
