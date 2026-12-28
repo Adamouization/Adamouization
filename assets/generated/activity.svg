@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="264" viewBox="0 0 720 264">
-  <title>52 weeks ending 2026-12-27: 513 contributions, current streak 2d, best streak 10d</title>
+  <title>52 weeks ending 2026-12-28: 513 contributions, current streak 3d, best streak 10d</title>
   <rect width="720" height="264" rx="14" fill="#0d1117"/>
   <g font-family="monospace" font-size="18" fill="#b6c6ce">
     <text x="24" y="35">Contributions</text>
@@ -7,65 +7,65 @@
     <text x="504" y="35">Best streak</text>
     <g font-size="30" fill="#43e399" font-weight="bold">
       <text x="24" y="73">513</text>
-      <text x="264" y="73">2d</text>
+      <text x="264" y="73">3d</text>
       <text x="504" y="73">10d</text>
     </g>
     <g fill="#32c78a">
-      <rect x="24" y="112" width="10" height="52" rx="2"><title>25 contributions</title></rect>
-      <rect x="37" y="129" width="10" height="35" rx="2"><title>17 contributions</title></rect>
-      <rect x="50" y="148" width="10" height="16" rx="2"><title>8 contributions</title></rect>
-      <rect x="63" y="148" width="10" height="16" rx="2"><title>8 contributions</title></rect>
-      <rect x="76" y="154" width="10" height="10" rx="2"><title>5 contributions</title></rect>
-      <rect x="89" y="154" width="10" height="10" rx="2"><title>5 contributions</title></rect>
+      <rect x="24" y="135" width="10" height="29" rx="2"><title>25 contributions</title></rect>
+      <rect x="37" y="145" width="10" height="19" rx="2"><title>16 contributions</title></rect>
+      <rect x="50" y="156" width="10" height="8" rx="2"><title>7 contributions</title></rect>
+      <rect x="63" y="153" width="10" height="11" rx="2"><title>9 contributions</title></rect>
+      <rect x="76" y="159" width="10" height="5" rx="2"><title>4 contributions</title></rect>
+      <rect x="89" y="158" width="10" height="6" rx="2"><title>5 contributions</title></rect>
       <rect x="102" y="162" width="10" height="2" rx="2"><title>1 contributions</title></rect>
-      <rect x="115" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
-      <rect x="128" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
-      <rect x="141" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
+      <rect x="115" y="157" width="10" height="7" rx="2"><title>6 contributions</title></rect>
+      <rect x="128" y="159" width="10" height="5" rx="2"><title>4 contributions</title></rect>
+      <rect x="141" y="162" width="10" height="2" rx="2"><title>2 contributions</title></rect>
       <rect x="154" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="167" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="180" y="162" width="10" height="2" rx="2"><title>1 contributions</title></rect>
-      <rect x="193" y="160" width="10" height="4" rx="2"><title>2 contributions</title></rect>
-      <rect x="206" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
-      <rect x="219" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
+      <rect x="193" y="162" width="10" height="2" rx="2"><title>2 contributions</title></rect>
+      <rect x="206" y="153" width="10" height="11" rx="2"><title>9 contributions</title></rect>
+      <rect x="219" y="160" width="10" height="4" rx="2"><title>3 contributions</title></rect>
       <rect x="232" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="245" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="258" y="162" width="10" height="2" rx="2"><title>1 contributions</title></rect>
-      <rect x="271" y="160" width="10" height="4" rx="2"><title>2 contributions</title></rect>
-      <rect x="284" y="125" width="10" height="39" rx="2"><title>19 contributions</title></rect>
-      <rect x="297" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
+      <rect x="271" y="160" width="10" height="4" rx="2"><title>3 contributions</title></rect>
+      <rect x="284" y="143" width="10" height="21" rx="2"><title>18 contributions</title></rect>
+      <rect x="297" y="157" width="10" height="7" rx="2"><title>6 contributions</title></rect>
       <rect x="310" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="323" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
-      <rect x="336" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
-      <rect x="349" y="152" width="10" height="12" rx="2"><title>6 contributions</title></rect>
-      <rect x="362" y="150" width="10" height="14" rx="2"><title>7 contributions</title></rect>
-      <rect x="375" y="106" width="10" height="58" rx="2"><title>28 contributions</title></rect>
-      <rect x="388" y="135" width="10" height="29" rx="2"><title>14 contributions</title></rect>
-      <rect x="401" y="139" width="10" height="25" rx="2"><title>12 contributions</title></rect>
-      <rect x="414" y="158" width="10" height="6" rx="2"><title>3 contributions</title></rect>
-      <rect x="427" y="129" width="10" height="35" rx="2"><title>17 contributions</title></rect>
-      <rect x="440" y="96" width="10" height="68" rx="2"><title>33 contributions</title></rect>
-      <rect x="453" y="125" width="10" height="39" rx="2"><title>19 contributions</title></rect>
-      <rect x="466" y="156" width="10" height="8" rx="2"><title>4 contributions</title></rect>
-      <rect x="479" y="135" width="10" height="29" rx="2"><title>14 contributions</title></rect>
-      <rect x="492" y="106" width="10" height="58" rx="2"><title>28 contributions</title></rect>
-      <rect x="505" y="150" width="10" height="14" rx="2"><title>7 contributions</title></rect>
-      <rect x="518" y="145" width="10" height="19" rx="2"><title>9 contributions</title></rect>
-      <rect x="531" y="127" width="10" height="37" rx="2"><title>18 contributions</title></rect>
+      <rect x="336" y="157" width="10" height="7" rx="2"><title>6 contributions</title></rect>
+      <rect x="349" y="157" width="10" height="7" rx="2"><title>6 contributions</title></rect>
+      <rect x="362" y="131" width="10" height="33" rx="2"><title>28 contributions</title></rect>
+      <rect x="375" y="156" width="10" height="8" rx="2"><title>7 contributions</title></rect>
+      <rect x="388" y="138" width="10" height="26" rx="2"><title>22 contributions</title></rect>
+      <rect x="401" y="159" width="10" height="5" rx="2"><title>4 contributions</title></rect>
+      <rect x="414" y="158" width="10" height="6" rx="2"><title>5 contributions</title></rect>
+      <rect x="427" y="135" width="10" height="29" rx="2"><title>25 contributions</title></rect>
+      <rect x="440" y="135" width="10" height="29" rx="2"><title>25 contributions</title></rect>
+      <rect x="453" y="144" width="10" height="20" rx="2"><title>17 contributions</title></rect>
+      <rect x="466" y="149" width="10" height="15" rx="2"><title>13 contributions</title></rect>
+      <rect x="479" y="155" width="10" height="9" rx="2"><title>8 contributions</title></rect>
+      <rect x="492" y="129" width="10" height="35" rx="2"><title>30 contributions</title></rect>
+      <rect x="505" y="162" width="10" height="2" rx="2"><title>2 contributions</title></rect>
+      <rect x="518" y="153" width="10" height="11" rx="2"><title>9 contributions</title></rect>
+      <rect x="531" y="143" width="10" height="21" rx="2"><title>18 contributions</title></rect>
       <rect x="544" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
       <rect x="557" y="162" width="10" height="2" rx="2"><title>0 contributions</title></rect>
-      <rect x="570" y="143" width="10" height="21" rx="2"><title>10 contributions</title></rect>
-      <rect x="583" y="160" width="10" height="4" rx="2"><title>2 contributions</title></rect>
-      <rect x="596" y="156" width="10" height="8" rx="2"><title>4 contributions</title></rect>
+      <rect x="570" y="152" width="10" height="12" rx="2"><title>10 contributions</title></rect>
+      <rect x="583" y="160" width="10" height="4" rx="2"><title>3 contributions</title></rect>
+      <rect x="596" y="160" width="10" height="4" rx="2"><title>3 contributions</title></rect>
       <rect x="609" y="162" width="10" height="2" rx="2"><title>1 contributions</title></rect>
-      <rect x="622" y="150" width="10" height="14" rx="2"><title>7 contributions</title></rect>
-      <rect x="635" y="137" width="10" height="27" rx="2"><title>13 contributions</title></rect>
-      <rect x="648" y="98" width="10" height="66" rx="2"><title>32 contributions</title></rect>
-      <rect x="661" y="96" width="10" height="68" rx="2"><title>33 contributions</title></rect>
-      <rect x="674" y="98" width="10" height="66" rx="2"><title>32 contributions</title></rect>
-      <rect x="687" y="102" width="10" height="62" rx="2"><title>30 contributions</title></rect>
+      <rect x="622" y="156" width="10" height="8" rx="2"><title>7 contributions</title></rect>
+      <rect x="635" y="148" width="10" height="16" rx="2"><title>14 contributions</title></rect>
+      <rect x="648" y="96" width="10" height="68" rx="2"><title>58 contributions</title></rect>
+      <rect x="661" y="151" width="10" height="13" rx="2"><title>11 contributions</title></rect>
+      <rect x="674" y="109" width="10" height="55" rx="2"><title>47 contributions</title></rect>
+      <rect x="687" y="150" width="10" height="14" rx="2"><title>12 contributions</title></rect>
     </g>
     <text x="24" y="190">52 weeks</text>
-    <text x="696" y="190" text-anchor="end">through 2026-12-27</text>
+    <text x="696" y="190" text-anchor="end">through 2026-12-28</text>
     <path d="M24 207H696" stroke="#30363d"/>
     <text x="24" y="240">Repos: <tspan fill="#43e399">Python 12  ·  Jupyter Notebook 6  ·  Java 5  ·  TeX 5</tspan></text>
   </g>
